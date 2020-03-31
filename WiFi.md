@@ -78,7 +78,8 @@ Captured packets may contain a header before Dot11 one: a `PPI` or a `RadioTap`,
 ### Capturing wifi packets
 
 ```ruby
-PacketGen.capture(iface: 'wlan0') do |packet|
+# monitor: only since Packetgen 3.1.5. Before that, you have to set your iface in monitor mode through external tool
+PacketGen.capture(iface: 'wlan0', monitor: true) do |packet|
   # Here packet should be instances of PacketGen::Packet with a Dot11 header
   do_stuffs_with(packet)
 end
