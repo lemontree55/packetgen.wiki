@@ -44,7 +44,7 @@ of these fields at once through `PacketGen::Packet#calc`, these fields should be
 named `#length` and `#checksum`, respectively.
 
 Most of PacketGen header classes inherit from [`PacketGen::Header::Base`](http://www.rubydoc.info/gems/packetgen/PacketGen/Header/Base)
-class. This class implements [minimal API](https://github.com/sdaubert/packetgen/wiki/Create-Custom-Protocol#header-minimal-api)
+class. This class implements [minimal API](https://github.com/lemontree55/packetgen/wiki/Create-Custom-Protocol#header-minimal-api)
 needed to parse packets and add headers to packets.
 
 ## Types

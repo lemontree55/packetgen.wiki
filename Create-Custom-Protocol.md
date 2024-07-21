@@ -153,7 +153,7 @@ class SNMP < PacketGen::Header::ASN1Base
 end
 ```
 
-This definition uses lots of stuffs from [`rasn1`](https://github.com/sdaubert/rasn1/wiki) gem:
+This definition uses lots of stuffs from [`rasn1`](https://github.com/lemontree55/rasn1/wiki) gem:
 * `sequence` defines a ASN.1 Sequence named `message`. This sequence contains:
   * an Enumerated named `version`,
   * an Octet String named `community`,

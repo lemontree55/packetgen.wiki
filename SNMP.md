@@ -44,13 +44,13 @@ encodings.
 ### rasn1 gem
 
 rasn1 gem provides a `RASN1::Model` class to define complex ASN.1 objects. See
-[Rasn1 wiki](https://github.com/sdaubert/rasn1/wiki) for a simple example.
+[Rasn1 wiki](https://github.com/lemontree55/rasn1/wiki) for a simple example.
 
 ## SNMP
 
 In PacketGen, `SNMP` header inherits from `PacketGen::Header::ASN1Base`, which
 inherits from `RASN1::Model`.
-`Header::ASN1Base` provides [Header minimal API](https://github.com/sdaubert/packetgen/wiki/Create-Custom-Protocol#Header-minimal-API).
+`Header::ASN1Base` provides [Header minimal API](https://github.com/lemontree55/packetgen/wiki/Create-Custom-Protocol#Header-minimal-API).
 
 Some ASN1. objets are also defined in `PacketGen::Header::SNMP` namespace:
 
@@ -197,10 +197,10 @@ PDU ::= SEQUENCE {
                     notWritable(17),
                     inconsistentName(18)
                 },
-        
+
             error-index                 -- sometimes ignored
                 INTEGER (0..max-bindings),
-        
+
             variable-bindings           -- values are sometimes ignored
                 VarBindList
         }
