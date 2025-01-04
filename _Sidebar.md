@@ -2,7 +2,7 @@
 
 * [[Home]]
 * [[Getting Started]]
-    * [[Interactive-Console]]
+  * [[Interactive-Console]]
 * [[Supported Protocols]]
 
 **Use Cases**
@@ -10,7 +10,7 @@
 * [[TCP/IP]]
 * [[WiFi]]
 * [[SNMP]]
-    
+
 **Advanced**
 
 * [[Understanding PacketGen Structure]]

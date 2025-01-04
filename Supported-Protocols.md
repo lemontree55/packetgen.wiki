@@ -24,6 +24,7 @@ PacketGen provides built-in packet parsers for the following protocols:
 | [GRE](http://www.rubydoc.info/gems/packetgen/PacketGen/Header/GRE)   	    |     ✔     	| |
 | [TCP](http://www.rubydoc.info/gems/packetgen/PacketGen/Header/TCP)   	    |     ✔     	| |
 | [UDP](http://www.rubydoc.info/gems/packetgen/PacketGen/Header/UDP)   	    |     ✔     	| |
+| [SCTP](http://www.rubydoc.info/gems/packetgen/PacketGen/Header/SCTP)      |     ✔     	| |
 | [DNS](http://www.rubydoc.info/gems/packetgen/PacketGen/Header/DNS)   	    |     ✔     	| |
 | [EAP](http://www.rubydoc.info/gems/packetgen/PacketGen/Header/EAP)   	    |     ✔      	| |
 | [ESP](http://www.rubydoc.info/gems/packetgen-plugin-ipsec/PacketGen/Plugin/ESP)   	    |     P     	| [packetgen-plugin-ipsec](https://github.com/sdaubert/packetgen-plugin-ipsec) |
@@ -38,8 +39,8 @@ PacketGen provides built-in packet parsers for the following protocols:
 
 ##### Table Legend
 | Symbol 	|    Description  	|
-|:-------:|:-----------------:|
-|    ✔   	|     Supported     |
-|    ❗    | Under development |
-|    ❌   	|   Not Supported   |
-|    P          |  Plugin           |
+|:---------:|:-----------------:|
+|    ✔      |     Supported     |
+|    ❗     | Under development |
+|    ❌     |   Not Supported   |
+|    P      |  Plugin           |

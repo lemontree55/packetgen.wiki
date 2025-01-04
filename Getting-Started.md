@@ -81,14 +81,14 @@ pg> pkt.ip
               Addr          src: 192.168.0.200
               Addr          dst: 192.168.0.1
 
-pg> 
+pg>
 
 ```
 
 Here, `gen` (a shortcut to `PacketGen.gen`) generate a `PacketGen::Packet` object
 with a IP header.
 
-Then, IP header is accessed and/or modified to `#ip` method, which returns a
+Then, IP header is accessed and/or modified using `#ip` method, which returns a
 `PacketGen::Header::IP` object (mapping of a IP header).
 
 ### Put layers together
@@ -128,9 +128,9 @@ pg> pkt.add('TCP')
              Int16       window: 0          (0x0000)
              Int16     checksum: 0          (0x0000)
              Int16  urg_pointer: 0          (0x0000)
-           Options      options: 
+           Options      options:
 
-pg> 
+pg>
 ```
 
 `#add` may be chained:
@@ -169,9 +169,9 @@ pg> pkt = gen('Eth').add('IP', src: '1.1.1.1', dst: '2.2.2.2').add('TCP', dport:
              Int16       window: 0          (0x0000)
              Int16     checksum: 0          (0x0000)
              Int16  urg_pointer: 0          (0x0000)
-           Options      options: 
+           Options      options:
 
-pg> 
+pg>
 ```
 
 You may also add whatever you want as packet body:
@@ -212,14 +212,14 @@ pg> pkt
              Int16       window: 0          (0x0000)
              Int16     checksum: 0          (0x0000)
              Int16  urg_pointer: 0          (0x0000)
-           Options      options: 
+           Options      options:
 ---- Body ------------------------------------------------------------
  00 01 02 03 04 05 06 07 08 09 10 11 12 13 14 15
 ----------------------------------------------------------------------
  47 45 54 20 2f 20 48 54 54 50 31 2e 30 0d 0a 0d  GET / HTTP1.0...
  0a                                               .
 ----------------------------------------------------------------------
-pg> 
+pg>
 ```
 
 ### Generate binary data and read packets
@@ -263,7 +263,7 @@ pg> parse(str)
              Int16       window: 0          (0x0000)
              Int16     checksum: 0          (0x0000)
              Int16  urg_pointer: 0          (0x0000)
-           Options      options: 
+           Options      options:
 ---- Body ------------------------------------------------------------
  00 01 02 03 04 05 06 07 08 09 10 11 12 13 14 15
 ----------------------------------------------------------------------
@@ -314,7 +314,7 @@ All calculable fields (in general, lengths and checksums) will be set before sen
 pg> pkt.to_w('eth0', calc: false)
 ```
 
-Of course, this is to you to put correct values for addresses or ports, by example.
+Of course, this is to you to put correct values for addresses or ports, for example.
 
 ### Capture packets
 

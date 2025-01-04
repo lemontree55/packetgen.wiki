@@ -54,29 +54,29 @@ inherits from `RASN1::Model`.
 
 Some ASN1. objets are also defined in `PacketGen::Header::SNMP` namespace:
 
-* [`PDUs`](http://www.rubydoc.info/gems/packetgen/PacketGen/Header/SNMP/PDUs),
+* [`PDUs`](https://www.rubydoc.info/gems/packetgen/PacketGen/Header/SNMP/PDUs),
     which is a CHOICE between all SNMP PDUs,
-* [`GetRequest`](http://www.rubydoc.info/gems/packetgen/PacketGen/Header/SNMP/GetRequest),
+* [`GetRequest`](https://www.rubydoc.info/gems/packetgen/PacketGen/Header/SNMP/GetRequest),
     which is the model of a SNMP Get request,
-* [`GetNextRequest`](http://www.rubydoc.info/gems/packetgen/PacketGen/Header/SNMP/GetNextRequest),
-* [`GetResponse`](http://www.rubydoc.info/gems/packetgen/PacketGen/Header/SNMP/GetResponse),
-* [`SetRequest`](http://www.rubydoc.info/gems/packetgen/PacketGen/Header/SNMP/SetRequest),
-* [`Trapv1`](http://www.rubydoc.info/gems/packetgen/PacketGen/Header/SNMP/Trapv1),
+* [`GetNextRequest`](https://www.rubydoc.info/gems/packetgen/PacketGen/Header/SNMP/GetNextRequest),
+* [`GetResponse`](https://www.rubydoc.info/gems/packetgen/PacketGen/Header/SNMP/GetResponse),
+* [`SetRequest`](https://www.rubydoc.info/gems/packetgen/PacketGen/Header/SNMP/SetRequest),
+* [`Trapv1`](https://www.rubydoc.info/gems/packetgen/PacketGen/Header/SNMP/Trapv1),
     which is Trap PDU for SNMPv1,
-* [`Bulk`](http://www.rubydoc.info/gems/packetgen/PacketGen/Header/SNMP/Bulk),
-* [`InformRequest`](http://www.rubydoc.info/gems/packetgen/PacketGen/Header/SNMP/InformRequest),
-* [`Trapv2`](http://www.rubydoc.info/gems/packetgen/PacketGen/Header/SNMP/Trapv2),
+* [`Bulk`](https://www.rubydoc.info/gems/packetgen/PacketGen/Header/SNMP/Bulk),
+* [`InformRequest`](https://www.rubydoc.info/gems/packetgen/PacketGen/Header/SNMP/InformRequest),
+* [`Trapv2`](https://www.rubydoc.info/gems/packetgen/PacketGen/Header/SNMP/Trapv2),
     which is Trap PDU for SNMPv2,
-* [`Report`](http://www.rubydoc.info/gems/packetgen/PacketGen/Header/SNMP/Report),
-* [`VariableBindings`](http://www.rubydoc.info/gems/packetgen/PacketGen/Header/SNMP/VariableBindings),
+* [`Report`](https://www.rubydoc.info/gems/packetgen/PacketGen/Header/SNMP/Report),
+* [`VariableBindings`](https://www.rubydoc.info/gems/packetgen/PacketGen/Header/SNMP/VariableBindings),
     which is a SEQUENCE OF (an array of) `VarBind`. This class is used in PDU classes,
-* [`VarBind`](http://www.rubydoc.info/gems/packetgen/PacketGen/Header/SNMP/VarBind),
+* [`VarBind`](https://www.rubydoc.info/gems/packetgen/PacketGen/Header/SNMP/VarBind),
     which is an association between a name (as an OBJECT ID) and a value (its type
     depends on its name).
 
 ### SNMP base class
 
-[`SNMP`](http://www.rubydoc.info/gems/packetgen/PacketGen/Header/SNMP) class
+[`SNMP`](https://www.rubydoc.info/gems/packetgen/PacketGen/Header/SNMP) class
 is a simple ASN.1 object defined like this:
 
 ```ruby
@@ -329,7 +329,7 @@ Bulk accessors:
 bulk.pdu[:id]                # => RASN1::Types::Integer
 bulk.pdu[:non_repeaters]     # => RASN1::Types::Integer
 bulk.pdu[:max_repetitions]   # => RASN1::Types::Integer
-bulk.pdu[:varbindlist        # => PacketGen::Header::SNMP::VariableBindings
+bulk.pdu[:varbindlist]       # => PacketGen::Header::SNMP::VariableBindings
 ```
 
 ### SNMP::InformRequest class

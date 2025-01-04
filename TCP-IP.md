@@ -137,7 +137,7 @@ pg> pkt
 ----------------------------------------------------------------------
 ```
 
-See also http://rubydoc.info/gems/packetgen/PacketGen/Header/IP.
+See also https://rubydoc.info/gems/packetgen/PacketGen/Header/IP.
 
 ### TCP header
 
@@ -195,7 +195,7 @@ pg> PacketGen::Header::TCP.new(dport: 80, sport: 32768 + rand(2**15))
              Int16       window: 0          (0x0000)
              Int16     checksum: 0          (0x0000)
              Int16  urg_pointer: 0          (0x0000)
-           Options      options: 
+           Options      options:
 
 ```
 
@@ -322,10 +322,9 @@ pkt.tcp.options.each do |opt|
 end
 ```
 
-See also http://rubydoc.info/gems/packetgen/PacketGen/Header/TCP.
+See also https://rubydoc.info/gems/packetgen/PacketGen/Header/TCP.
 
 ### UDP header
-
 
 A UDP header consists of:
 
@@ -411,7 +410,7 @@ pg> pkt
 ----------------------------------------------------------------------
 ```
 
-See also http://rubydoc.info/gems/packetgen/PacketGen/Header/UDP.
+See also https://rubydoc.info/gems/packetgen/PacketGen/Header/UDP.
 
 ### ICMP header
 
@@ -490,7 +489,7 @@ pg> pkt
 ----------------------------------------------------------------------
 ```
 
-See also http://rubydoc.info/gems/packetgen/PacketGen/Header/ICMP.
+See also https://rubydoc.info/gems/packetgen/PacketGen/Header/ICMP.
 
 ## Mastering IPv6 stack protocols
 
@@ -593,7 +592,7 @@ pg> pkt
 ----------------------------------------------------------------------
 ```
 
-See also http://rubydoc.info/gems/packetgen/PacketGen/Header/IPv6.
+See also https://rubydoc.info/gems/packetgen/PacketGen/Header/IPv6.
 
 ### TCP and UDP headers
 
@@ -626,7 +625,7 @@ pg> pkt
              Int16       window: 0          (0x0000)
              Int16     checksum: 0          (0x0000)
              Int16  urg_pointer: 0          (0x0000)
-           Options      options: 
+           Options      options:
 ```
 
 ### ICMPv6 header
@@ -668,7 +667,7 @@ pg> pkt
 ----------------------------------------------------------------------
 ```
 
-See also http://rubydoc.info/gems/packetgen/PacketGen/Header/ICMPv6.
+See also https://rubydoc.info/gems/packetgen/PacketGen/Header/ICMPv6.
 
 ## Sending packets
 

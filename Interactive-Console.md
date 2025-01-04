@@ -3,6 +3,7 @@ PacketGen provides an interactive console: `pgconsole`. It may be used to quickl
 `pgconsole` uses IRB, or Pry if it is installed. It includes [PacketGen](http://www.rubydoc.info/gems/packetgen/PacketGen) class methods and [PacketGen::Utils](http://www.rubydoc.info/gems/packetgen/PacketGen/Utils) ones to simplify access to them.
 
 ## Quick access to PacketGen methods
+
 `gen`, `parse`, `capture`, `read`, `write` and `default_iface` are quickly accessible:
 
 ```
@@ -31,7 +32,8 @@ pg>
 pg> capture { |pkt| p pkt }
 ```
 
-## local configuration
+## Local configuration
+
 `pgconsole` provides quick access to local network configuration through `config`, a [PacketGen::Config](http://www.rubydoc.info/gems/packetgen/PacketGen/Config) object:
 
 ```
@@ -58,6 +60,7 @@ pg> pkt.to_w
 ```
 
 ## Utils
+
 To ease tests, Methods from `PacketGen::Utils` module are quickly accessible from `pgconsole`:
 ```
 pg> PacketGen::Utils.arp '192.168.0.1'
@@ -67,6 +70,7 @@ pg> arp '192.168.0.1'
 ```
 
 Utils methods are:
+
 * [`arp`](http://www.rubydoc.info/gems/packetgen/PacketGen/Utils#arp-class_method)
     to get MAC address for given IP address,
 * [`arp_spoof`](http://www.rubydoc.info/gems/packetgen/PacketGen/Utils#arp_spoof-class_method)
